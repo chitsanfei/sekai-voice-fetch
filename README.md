@@ -11,7 +11,7 @@
     <a href="https://github.com/MashiroSA/sekai-voice-fetch/issues"><img src="https://img.shields.io/github/issues/MashiroSA/sekai-voice-fetch"></a>
     <a href="https://github.com/MashiroSA/sekai-voice-fetch/forks"><img src="https://img.shields.io/github/forks/MashiroSA/sekai-voice-fetch"></a>
     <a href="https://github.com/MashiroSA/sekai-voice-fetch"><img src="https://img.shields.io/github/stars/MashiroSA/sekai-voice-fetch"></a>
-    <a href="https://github.com/MashiroSA/sekai-voice-fetch/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MashiroSA/sekai-voice-fetch"></a>
+    <a href="./LICENSE">MITNC-1.0</a>
     <a href="https://github.com/MashiroSA/sekai-voice-fetch"><img src="https://img.shields.io/github/commit-activity/t/MashiroSA/sekai-voice-fetch"></a>
 </p>
 
@@ -94,7 +94,7 @@ proxy_port = 7890
 
 ## 许可证
 
-`sekai-voice-fetch` 采用 `MIT` 许可证进行开源
+緋原创的 Python 项目代码以源码可用（source-available）方式发布，适用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。此变更不影响先前发布版本所适用的许可条款，也不改变第三方材料的权利和许可，包括 `assets/img/stamp.png`、第三方模板、依赖项、Project Sekai 和 SEGA 的素材，以及 `sekai.best` 托管内容。
 
 ```text
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
